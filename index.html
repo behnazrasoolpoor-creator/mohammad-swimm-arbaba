@@ -1,0 +1,1536 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آکادمی آموزش شنا و مهارت‌های آبی | مربی محمد مولودی - گروه آربابا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary-deep: #023e8a;
+      --primary-ocean: #0077b6;
+      --primary-aqua: #00b4d8;
+      --light-pool: #caf0f8;
+      --bg-surface: #f4fbff;
+      --white: #ffffff;
+      --accent-orange: #ff7b00;
+      --accent-orange-hover: #e56b00;
+      --success-green: #10b981;
+      --danger-red: #ef4444;
+      --text-dark: #102a43;
+      --text-muted: #486581;
+      --shadow-card: 0 10px 25px rgba(0, 119, 182, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background-color: var(--bg-surface);
+      color: var(--text-dark);
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    /* نوار ناوبری */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(2, 62, 138, 0.96);
+      backdrop-filter: blur(8px);
+      color: var(--white);
+      padding: 12px 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.14);
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-badge {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 0.98rem;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-aqua), var(--accent-orange));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #e0f7fa;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-orange);
+    }
+
+    .lang-btn {
+      background: var(--accent-orange);
+      color: var(--white);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+      box-shadow: 0 4px 10px rgba(255, 123, 0, 0.35);
+    }
+
+    .lang-btn:hover {
+      background: var(--accent-orange-hover);
+      transform: translateY(-2px);
+    }
+
+    /* بخش هدر و بنر کامل بدون برش */
+    .hero {
+      background: linear-gradient(160deg, var(--primary-deep) 0%, var(--primary-ocean) 55%, var(--primary-aqua) 100%);
+      color: var(--white);
+      padding: 36px 20px 68px;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .group-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 6px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.3rem, 3vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.55;
+      margin-bottom: 12px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero p {
+      max-width: 780px;
+      margin: 0 auto 26px;
+      font-size: 0.98rem;
+      color: #e6f9ff;
+    }
+
+    .banner-frame {
+      max-width: 980px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 18px 42px rgba(2, 62, 138, 0.38);
+      background: var(--white);
+    }
+
+    .banner-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .wave-divider {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .wave-divider svg {
+      display: block;
+      width: 100%;
+      height: 44px;
+    }
+
+    /* ساختار بخش‌های صفحه */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 44px 20px;
+    }
+
+    .section-block {
+      margin-bottom: 64px;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .section-header h2 {
+      font-size: 1.55rem;
+      color: var(--primary-deep);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* رده‌های سنی */
+    .age-pills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .age-pill {
+      background: var(--white);
+      border: 1.5px solid var(--light-pool);
+      color: var(--primary-ocean);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      box-shadow: 0 3px 10px rgba(0, 119, 182, 0.06);
+    }
+
+    .age-pill.highlight {
+      background: var(--primary-ocean);
+      color: var(--white);
+      border-color: var(--primary-ocean);
+    }
+
+    /* گالری تصاویر پیکساری */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 22px;
+    }
+
+    .pixar-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(0, 180, 216, 0.18);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pixar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 32px rgba(0, 119, 182, 0.2);
+    }
+
+    .pixar-img-wrap {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: #e0f4fc;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .pixar-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .pixar-card:hover .pixar-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(2, 62, 138, 0.85);
+      color: var(--white);
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .pixar-body {
+      padding: 18px;
+      flex-grow: 1;
+    }
+
+    .pixar-body h3 {
+      font-size: 1.06rem;
+      color: var(--primary-deep);
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    .pixar-body p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* بخش رادیو استخر (پادکست‌های دوزبانه) */
+    .podcast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .podcast-card {
+      background: linear-gradient(145deg, #ffffff 0%, #eaf8ff 100%);
+      border: 1.5px solid rgba(0, 180, 216, 0.3);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .podcast-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .podcast-badge {
+      background: var(--primary-ocean);
+      color: var(--white);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .podcast-badge.ku {
+      background: var(--accent-orange);
+    }
+
+    .podcast-duration {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .podcast-card h3 {
+      color: var(--primary-deep);
+      font-size: 1.12rem;
+    }
+
+    .podcast-card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .podcast-card audio {
+      width: 100%;
+      height: 44px;
+      border-radius: 10px;
+      margin-top: 4px;
+    }
+
+    /* بخش ویدیوهای آموزشی */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .video-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(0, 119, 182, 0.16);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .video-wrapper {
+      background: #06182c;
+      position: relative;
+      width: 100%;
+    }
+
+    .video-wrapper video {
+      width: 100%;
+      max-height: 260px;
+      display: block;
+      object-fit: contain;
+      background: #06182c;
+    }
+
+    .video-alert {
+      display: none;
+      padding: 12px 14px;
+      background: #fff8e6;
+      color: #7c4a03;
+      border-top: 1px solid #ffe08a;
+      font-size: 0.83rem;
+      line-height: 1.65;
+    }
+
+    .video-alert code {
+      background: rgba(0, 0, 0, 0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    .video-info {
+      padding: 18px;
+    }
+
+    .video-meta {
+      display: inline-block;
+      background: var(--light-pool);
+      color: var(--primary-deep);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .video-info h3 {
+      font-size: 1.06rem;
+      color: var(--primary-deep);
+      margin-bottom: 6px;
+    }
+
+    .video-info p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* بخش بازی تعاملی چالش شناگر هوشمند */
+    .game-container {
+      background: linear-gradient(180deg, #023e8a 0%, #0077b6 100%);
+      border-radius: var(--radius-lg);
+      padding: 26px 20px;
+      color: var(--white);
+      box-shadow: 0 18px 36px rgba(2, 62, 138, 0.25);
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .game-hud {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .hud-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .oxygen-bar-wrap {
+      width: 110px;
+      height: 12px;
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .oxygen-bar-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, #38bdf8, #4ade80);
+      transition: width 0.15s linear;
+    }
+
+    .canvas-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 3px solid rgba(255, 255, 255, 0.4);
+      background: #0096c7;
+    }
+
+    canvas#swimCanvas {
+      display: block;
+      width: 100%;
+      height: 380px;
+      touch-action: none;
+    }
+
+    .game-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(2, 32, 74, 0.86);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      gap: 14px;
+    }
+
+    .game-overlay.hidden {
+      display: none;
+    }
+
+    .game-overlay h3 {
+      font-size: 1.35rem;
+      color: #90e0ef;
+    }
+
+    .game-overlay p {
+      font-size: 0.92rem;
+      max-width: 460px;
+      color: #e0f7fa;
+    }
+
+    .game-tip-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      color: #ffd166;
+      max-width: 480px;
+    }
+
+    .btn-primary {
+      background: var(--accent-orange);
+      color: var(--white);
+      border: none;
+      padding: 11px 26px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(255, 123, 0, 0.4);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-orange-hover);
+      transform: translateY(-2px);
+    }
+
+    .touch-controls {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    .touch-btn {
+      background: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      padding: 10px 28px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .touch-btn:active {
+      background: var(--accent-orange);
+    }
+
+    /* بخش فرم تعیین سطح و ثبت‌نام */
+    .form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px 26px;
+      max-width: 720px;
+      margin: 0 auto;
+      box-shadow: var(--shadow-card);
+      border: 1.5px solid rgba(0, 180, 216, 0.25);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group label {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary-deep);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-dark);
+      background: #f8fcff;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-ocean);
+      background: var(--white);
+    }
+
+    .form-result {
+      display: none;
+      margin-top: 20px;
+      background: #ecfdf5;
+      border: 1.5px solid #6ee7b7;
+      border-radius: var(--radius-md);
+      padding: 18px;
+      color: #065f46;
+    }
+
+    .form-result.active {
+      display: block;
+    }
+
+    .copy-summary-btn {
+      margin-top: 12px;
+      background: var(--primary-ocean);
+      color: var(--white);
+      border: none;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* مودال بزرگ‌نمایی تصویر */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 24, 54, 0.88);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox-box {
+      max-width: 720px;
+      width: 100%;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      text-align: center;
+      position: relative;
+    }
+
+    .lightbox-box img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      background: #0a192f;
+    }
+
+    .lightbox-caption {
+      padding: 14px 18px;
+      font-weight: 700;
+      color: var(--primary-deep);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--accent-orange);
+      color: var(--white);
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* فوتر */
+    footer {
+      background: var(--primary-deep);
+      color: #d9f2ff;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.92rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding: 26px 14px 52px;
+      }
+      canvas#swimCanvas {
+        height: 330px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- نوار ناوبری -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-badge">
+        <div class="brand-icon">🏊‍♂️</div>
+        <span data-i18n="brand">گروه آربابا | مربی محمد مولودی</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#gallery" data-i18n="navGallery">گالری آموزشی</a>
+        <a href="#podcasts" data-i18n="navPodcast">پادکست‌ها</a>
+        <a href="#videos" data-i18n="navVideo">ویدیوها</a>
+        <a href="#game-zone" data-i18n="navGame">بازی شناگر</a>
+        <a href="#register-zone" data-i18n="navRegister">تعیین سطح</a>
+      </nav>
+
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">کوردی سۆرانی</button>
+    </div>
+  </header>
+
+  <!-- بخش هدر و بنر کامل -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="group-tag" data-i18n="heroTag">آموزش علمی، ایمن و پرنشاط برای همه رده‌های سنی</span>
+      <h1 data-i18n="mainTitle">آکادمی آموزش شنا و مهارت‌های آبی همراه با مربی‌گری محمد مولودی در گروه آربابا</h1>
+      <p data-i18n="heroSubtitle">
+        از نخستین تجربه آشنایی با آب تا اصلاح تکنیک‌های حرفه‌ای شنا؛ ویژه جوانان، نوجوانان، کودکان و بزرگسالان با روش‌های نوین آموزشی.
+      </p>
+
+      <div class="banner-frame">
+        <img src="bannerswimm.jpg" alt="بنر آکادمی آموزش شنا محمد مولودی - گروه آربابا" />
+      </div>
+    </div>
+
+    <div class="wave-divider">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" fill="#f4fbff"></path>
+      </svg>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- بخش ۱: رده‌های سنی و گالری تصاویر پیکساری -->
+    <section class="section-block" id="gallery">
+      <div class="age-pills">
+        <span class="age-pill highlight" data-i18n="ageYouth">🔥 ویژه جوانان و نوجوانان</span>
+        <span class="age-pill" data-i18n="ageKids">🎈 کودکان (آشنایی با آب)</span>
+        <span class="age-pill" data-i18n="ageAdults">🏅 بزرگسالان (تندرستی و آب‌درمانی)</span>
+      </div>
+
+      <div class="section-header">
+        <h2 data-i18n="galleryTitle">دنیای پرانرژی شنا و مهارت‌های آبی</h2>
+        <p data-i18n="galleryDesc">برای مشاهده تصویر در اندازه بزرگ‌تر، روی هر کارت کلیک کنید.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="pixar-card">
+          <div class="pixar-img-wrap" onclick="openLightbox('mohammadswimm.jpg', document.getElementById('cap1').innerText)">
+            <img src="mohammadswimm.jpg" alt="مربی‌گری تخصصی شنا" />
+            <span class="zoom-hint" data-i18n="zoomText">بزرگ‌نمایی 🔍</span>
+          </div>
+          <div class="pixar-body">
+            <h3 id="cap1" data-i18n="card1Title">مربی‌گری اصولی و گام‌به‌گام</h3>
+            <p data-i18n="card1Desc">یادگیری صحیح تنفس، شناوری و استایل‌های استاندارد زیر نظر مستقیم مربی.</p>
+          </div>
+        </article>
+
+        <article class="pixar-card">
+          <div class="pixar-img-wrap" onclick="openLightbox('mohammadswimm1.jpg', document.getElementById('cap2').innerText)">
+            <img src="mohammadswimm1.jpg" alt="تمرینات ویژه جوانان" />
+            <span class="zoom-hint" data-i18n="zoomText">بزرگ‌نمایی 🔍</span>
+          </div>
+          <div class="pixar-body">
+            <h3 id="cap2" data-i18n="card2Title">قدرت، سرعت و استقامت جوانان</h3>
+            <p data-i18n="card2Desc">برنامه‌های تمرینی پرهیجان برای افزایش آمادگی جسمانی و تسلط کامل در عمق.</p>
+          </div>
+        </article>
+
+        <article class="pixar-card">
+          <div class="pixar-img-wrap" onclick="openLightbox('mswimm.jpg', document.getElementById('cap3').innerText)">
+            <img src="mswimm.jpg" alt="ایمنی و اعتمادبه‌نفس در آب" />
+            <span class="zoom-hint" data-i18n="zoomText">بزرگ‌نمایی 🔍</span>
+          </div>
+          <div class="pixar-body">
+            <h3 id="cap3" data-i18n="card3Title">اعتمادبه‌نفس و ایمنی در استخر</h3>
+            <p data-i18n="card3Desc">غلبه بر ترس از آب و آموزش مهارت‌های نجات فردی در محیطی امن و دوستانه.</p>
+          </div>
+        </article>
+
+        <article class="pixar-card">
+          <div class="pixar-img-wrap" onclick="openLightbox('mswimmgrupp.jpg', document.getElementById('cap4').innerText)">
+            <img src="mswimmgrupp.jpg" alt="تمرین گروهی در گروه آربابا" />
+            <span class="zoom-hint" data-i18n="zoomText">بزرگ‌نمایی 🔍</span>
+          </div>
+          <div class="pixar-body">
+            <h3 id="cap4" data-i18n="card4Title">نشاط تیمی در گروه آربابا</h3>
+            <p data-i18n="card4Desc">آموزش گروهی پویا برای کودکان، نوجوانان، جوانان و بزرگسالان در کنار هم.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- بخش ۲: رادیو استخر (پادکست‌های دوزبانه با فرمت MP3) -->
+    <section class="section-block" id="podcasts">
+      <div class="section-header">
+        <h2 data-i18n="podcastSectionTitle">🎧 رادیو استخر (پادکست‌های انگیزشی و آموزشی)</h2>
+        <p data-i18n="podcastSectionDesc">برای شنیدن پادکست به زبان فارسی یا کوردی سۆرانی، دکمه پخش را بزنید.</p>
+      </div>
+
+      <div class="podcast-grid">
+        <div class="podcast-card">
+          <div class="podcast-top">
+            <span class="podcast-badge" data-i18n="podFaBadge">نسخه فارسی</span>
+            <span class="podcast-duration">⏱ ۰۲:۲۲</span>
+          </div>
+          <h3 data-i18n="podFaTitle">پادکست انگیزشی: دعوت به دنیای پرنشاط آب</h3>
+          <p data-i18n="podFaDesc">گفت‌وگوی صمیمی درباره فواید شنا برای سلامت جسم و ذهن جوانان و نوجوانان.</p>
+          <audio controls preload="metadata" src="persianswimm.mp3"></audio>
+        </div>
+
+        <div class="podcast-card">
+          <div class="podcast-top">
+            <span class="podcast-badge ku" data-i18n="podKuBadge">کوردی سۆرانی</span>
+            <span class="podcast-duration">⏱ ٠٥:١٣</span>
+          </div>
+          <h3 data-i18n="podKuTitle">پۆدکاستی تایبەت: چێژ و تەندروستی لە مەلەوانگە</h3>
+          <p data-i18n="podKuDesc">ڕێنمایی گشتی و هاندانی لاوان و بنەماڵەکان بۆ فێربوونی زانستیی مەلەوانی لە گرووپی ئاربابا.</p>
+          <audio controls preload="metadata" src="kurdishswimm.mp3"></audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۳: آکادمی ویدیویی (۳ ویدیو) -->
+    <section class="section-block" id="videos">
+      <div class="section-header">
+        <h2 data-i18n="videoSectionTitle">🎬 آکادمی ویدیویی مهارت‌های شنا</h2>
+        <p data-i18n="videoSectionDesc">ویدیوهای کوتاه آموزشی و تمرینی همراه با مربی محمد مولودی</p>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-wrapper">
+            <video controls playsinline preload="metadata" src="swimm.mp4"></video>
+          </div>
+          <div class="video-info">
+            <span class="video-meta" data-i18n="vid1Time">مدت زمان: ۱۳ ثانیه</span>
+            <h3 data-i18n="vid1Title">بخش اول: شروع پرانرژی و آشنایی با محیط آب</h3>
+            <p data-i18n="vid1Desc">نمایی کوتاه از فضای آموزشی و حس نشاط در اولین گام‌های یادگیری شنا.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-wrapper">
+            <video controls playsinline preload="metadata" src="swimm1.mp4"></video>
+          </div>
+          <div class="video-info">
+            <span class="video-meta" data-i18n="vid2Time">مدت زمان: ۲۵ ثانیه</span>
+            <h3 data-i18n="vid2Title">بخش دوم: اجرای تکنیک و هماهنگی حرکت در استخر</h3>
+            <p data-i18n="vid2Desc">تمرکز بر ریتم دست‌وپا، تعادل بدن روی آب و افزایش سرعت شناگر.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-wrapper">
+            <video id="video3Player" controls playsinline preload="metadata" src="mswimm2.mp4" onerror="handleVideo3Error(this)"></video>
+            <div class="video-alert" id="video3Alert"></div>
+          </div>
+          <div class="video-info">
+            <span class="video-meta" data-i18n="vid3Time">مدت زمان: ۱۴ ثانیه</span>
+            <h3 data-i18n="vid3Title">بخش سوم: تسلط، ایمنی و اعتمادبه‌نفس در آب</h3>
+            <p data-i18n="vid3Desc">مرور نکات کلیدی کنترل تنفس و آرامش کامل در عمق استخر.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- بخش ۴: بازی تعاملی «چالش شناگر هوشمند» -->
+    <section class="section-block" id="game-zone">
+      <div class="section-header">
+        <h2 data-i18n="gameSectionTitle">🎮 بازی تعاملی «چالش شناگر هوشمند»</h2>
+        <p data-i18n="gameSectionDesc">حلقه‌های طلایی (🏅) و حباب‌های اکسیژن (🫧) را جمع کنید و از موانع (⚡) دوری کنید!</p>
+      </div>
+
+      <div class="game-container">
+        <div class="game-hud">
+          <div class="hud-item">
+            <span data-i18n="hudScore">امتیاز:</span>
+            <span id="scoreVal">0</span>
+          </div>
+          <div class="hud-item">
+            <span data-i18n="hudBest">رکورد:</span>
+            <span id="bestVal">0</span>
+          </div>
+          <div class="hud-item">
+            <span data-i18n="hudOxygen">اکسیژن:</span>
+            <div class="oxygen-bar-wrap">
+              <div class="oxygen-bar-fill" id="oxygenFill"></div>
+            </div>
+          </div>
+          <div class="hud-item" id="livesVal">❤️❤️❤️</div>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="swimCanvas" width="680" height="380"></canvas>
+
+          <div class="game-overlay" id="gameOverlay">
+            <h3 id="overlayTitle" data-i18n="gameStartTitle">آماده شیرجه در استخر آربابا هستی؟</h3>
+            <p id="overlayDesc" data-i18n="gameStartDesc">
+              با لمس صفحه یا دکمه‌های چپ و راست، شناگر را هدایت کن؛ حباب اکسیژن بگیر تا نفست تمام نشود و حلقه‌های امتیاز را شکار کن!
+            </p>
+            <div class="game-tip-box" id="gameTipBox" style="display:none;"></div>
+            <button class="btn-primary" id="startGameBtn" onclick="startGame()" data-i18n="gameStartBtn">شروع بازی 🏊‍♂️</button>
+          </div>
+        </div>
+
+        <div class="touch-controls">
+          <button class="touch-btn" id="btnRight" onpointerdown="moveSwimmer(1)" data-i18n="btnRight">راست ▶</button>
+          <button class="touch-btn" id="btnLeft" onpointerdown="moveSwimmer(-1)" data-i18n="btnLeft">◀ چپ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش ۵: فرم تعیین سطح و ثبت‌نام -->
+    <section class="section-block" id="register-zone">
+      <div class="section-header">
+        <h2 data-i18n="formSectionTitle">📝 فرم تعیین سطح و ثبت‌نام کلاس‌های شنا</h2>
+        <p data-i18n="formSectionDesc">مشخصات خود را وارد کنید تا برنامه تمرینی مناسب سطح و سن شما تنظیم شود.</p>
+      </div>
+
+      <div class="form-card">
+        <form id="swimmForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName" data-i18n="lblName">نام و نام خانوادگی هنرجو *</label>
+              <input type="text" id="fullName" required placeholder="مثال: آریان محمدی" />
+            </div>
+
+            <div class="form-group">
+              <label for="ageGroup" data-i18n="lblAge">رده سنی *</label>
+              <select id="ageGroup" required>
+                <option value="جوانان (۱۸ تا ۳۰ سال)" data-i18n="optYouth">جوانان (۱۸ تا ۳۰ سال)</option>
+                <option value="نوجوانان (۱۲ تا ۱۷ سال)" data-i18n="optTeen">نوجوانان (۱۲ تا ۱۷ سال)</option>
+                <option value="کودکان (۵ تا ۱۱ سال)" data-i18n="optKids">کودکان (۵ تا ۱۱ سال)</option>
+                <option value="بزرگسالان (بالای ۳۰ سال)" data-i18n="optAdult">بزرگسالان (بالای ۳۰ سال)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="skillLevel" data-i18n="lblLevel">سطح آشنایی فعلی با شنا *</label>
+              <select id="skillLevel" required>
+                <option value="مبتدی (آشنایی اولیه و غلبه بر ترس از آب)" data-i18n="optBeginner">مبتدی (آشنایی اولیه و غلبه بر ترس از آب)</option>
+                <option value="متوسط (آشنا با شنای کرال یا قورباغه)" data-i18n="optInter">متوسط (آشنا با شنای کرال یا قورباغه)</option>
+                <option value="پیشرفته (اصلاح تکنیک و افزایش سرعت)" data-i18n="optAdv">پیشرفته (اصلاح تکنیک و افزایش سرعت)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="phone" data-i18n="lblPhone">شماره تماس *</label>
+              <input type="tel" id="phone" required placeholder="0918xxxxxxx" />
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label for="notes" data-i18n="lblNotes">روزهای پیشنهادی یا هدف شما از یادگیری شنا (اختیاری)</label>
+            <textarea id="notes" rows="2" placeholder="مثال: روزهای زوج عصر / آمادگی جسمانی"></textarea>
+          </div>
+
+          <div style="text-align: center;">
+            <button type="submit" class="btn-primary" data-i18n="btnSubmitForm">ثبت درخواست تعیین سطح ✅</button>
+          </div>
+        </form>
+
+        <div class="form-result" id="formResult">
+          <p id="formSummaryText" style="white-space: pre-line; font-weight: 600;"></p>
+          <button type="button" class="copy-summary-btn" onclick="copyFormSummary()" data-i18n="btnCopySummary">کپی مشخصات برای ارسال به مربی 📋</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- پنجره بزرگ‌نمایی تصاویر -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-box">
+      <button class="lightbox-close" onclick="closeLightbox(event, true)">×</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- فوتر -->
+  <footer>
+    <p data-i18n="footerText"><strong>آکادمی آموزش شنا و مهارت‌های آبی — گروه آربابا</strong> | با مربی‌گری محمد مولودی</p>
+  </footer>
+
+  <script>
+    /* =========================
+       ۱. دیکشنری دوزبانه (فارسی / کوردی سۆرانی)
+       ========================= */
+    const translations = {
+      fa: {
+        brand: "گروه آربابا | مربی محمد مولودی",
+        navGallery: "گالری آموزشی",
+        navPodcast: "پادکست‌ها",
+        navVideo: "ویدیوها",
+        navGame: "بازی شناگر",
+        navRegister: "تعیین سطح",
+        heroTag: "آموزش علمی، ایمن و پرنشاط برای همه رده‌های سنی",
+        mainTitle: "آکادمی آموزش شنا و مهارت‌های آبی همراه با مربی‌گری محمد مولودی در گروه آربابا",
+        heroSubtitle: "از نخستین تجربه آشنایی با آب تا اصلاح تکنیک‌های حرفه‌ای شنا؛ ویژه جوانان، نوجوانان، کودکان و بزرگسالان با روش‌های نوین آموزشی.",
+        ageYouth: "🔥 ویژه جوانان و نوجوانان",
+        ageKids: "🎈 کودکان (آشنایی با آب)",
+        ageAdults: "🏅 بزرگسالان (تندرستی و آب‌درمانی)",
+        galleryTitle: "دنیای پرانرژی شنا و مهارت‌های آبی",
+        galleryDesc: "برای مشاهده تصویر در اندازه بزرگ‌تر، روی هر کارت کلیک کنید.",
+        zoomText: "بزرگ‌نمایی 🔍",
+        card1Title: "مربی‌گری اصولی و گام‌به‌گام",
+        card1Desc: "یادگیری صحیح تنفس، شناوری و استایل‌های استاندارد زیر نظر مستقیم مربی.",
+        card2Title: "قدرت، سرعت و استقامت جوانان",
+        card2Desc: "برنامه‌های تمرینی پرهیجان برای افزایش آمادگی جسمانی و تسلط کامل در عمق.",
+        card3Title: "اعتمادبه‌نفس و ایمنی در استخر",
+        card3Desc: "غلبه بر ترس از آب و آموزش مهارت‌های نجات فردی در محیطی امن و دوستانه.",
+        card4Title: "نشاط تیمی در گروه آربابا",
+        card4Desc: "آموزش گروهی پویا برای کودکان، نوجوانان، جوانان و بزرگسالان در کنار هم.",
+        podcastSectionTitle: "🎧 رادیو استخر (پادکست‌های انگیزشی و آموزشی)",
+        podcastSectionDesc: "برای شنیدن پادکست به زبان فارسی یا کوردی سۆرانی، دکمه پخش را بزنید.",
+        podFaBadge: "نسخه فارسی",
+        podFaTitle: "پادکست انگیزشی: دعوت به دنیای پرنشاط آب",
+        podFaDesc: "گفت‌وگوی صمیمی درباره فواید شنا برای سلامت جسم و ذهن جوانان و نوجوانان.",
+        podKuBadge: "کوردی سۆرانی",
+        podKuTitle: "پۆدکاستی تایبەت: چێژ و تەندروستی لە مەلەوانگە",
+        podKuDesc: "ڕێنمایی گشتی و هاندانی لاوان و بنەماڵەکان بۆ فێربوونی زانستیی مەلەوانی لە گرووپی ئاربابا.",
+        videoSectionTitle: "🎬 آکادمی ویدیویی مهارت‌های شنا",
+        videoSectionDesc: "ویدیوهای کوتاه آموزشی و تمرینی همراه با مربی محمد مولودی",
+        vid1Time: "مدت زمان: ۱۳ ثانیه",
+        vid1Title: "بخش اول: شروع پرانرژی و آشنایی با محیط آب",
+        vid1Desc: "نمایی کوتاه از فضای آموزشی و حس نشاط در اولین گام‌های یادگیری شنا.",
+        vid2Time: "مدت زمان: ۲۵ ثانیه",
+        vid2Title: "بخش دوم: اجرای تکنیک و هماهنگی حرکت در استخر",
+        vid2Desc: "تمرکز بر ریتم دست‌وپا، تعادل بدن روی آب و افزایش سرعت شناگر.",
+        vid3Time: "مدت زمان: ۱۴ ثانیه",
+        vid3Title: "بخش سوم: تسلط، ایمنی و اعتمادبه‌نفس در آب",
+        vid3Desc: "مرور نکات کلیدی کنترل تنفس و آرامش کامل در عمق استخر.",
+        gameSectionTitle: "🎮 بازی تعاملی «چالش شناگر هوشمند»",
+        gameSectionDesc: "حلقه‌های طلایی (🏅) و حباب‌های اکسیژن (🫧) را جمع کنید و از موانع (⚡) دوری کنید!",
+        hudScore: "امتیاز:",
+        hudBest: "رکورد:",
+        hudOxygen: "اکسیژن:",
+        gameStartTitle: "آماده شیرجه در استخر آربابا هستی؟",
+        gameStartDesc: "با لمس صفحه یا دکمه‌های چپ و راست، شناگر را هدایت کن؛ حباب اکسیژن بگیر تا نفست تمام نشود و حلقه‌های امتیاز را شکار کن!",
+        gameStartBtn: "شروع بازی 🏊‍♂️",
+        gameRestartBtn: "شروع دوباره 🔄",
+        gameOverTitle: "پایان دور شنا!",
+        btnRight: "راست ▶",
+        btnLeft: "◀ چپ",
+        formSectionTitle: "📝 فرم تعیین سطح و ثبت‌نام کلاس‌های شنا",
+        formSectionDesc: "مشخصات خود را وارد کنید تا برنامه تمرینی مناسب سطح و سن شما تنظیم شود.",
+        lblName: "نام و نام خانوادگی هنرجو *",
+        lblAge: "رده سنی *",
+        optYouth: "جوانان (۱۸ تا ۳۰ سال)",
+        optTeen: "نوجوانان (۱۲ تا ۱۷ سال)",
+        optKids: "کودکان (۵ تا ۱۱ سال)",
+        optAdult: "بزرگسالان (بالای ۳۰ سال)",
+        lblLevel: "سطح آشنایی فعلی با شنا *",
+        optBeginner: "مبتدی (آشنایی اولیه و غلبه بر ترس از آب)",
+        optInter: "متوسط (آشنا با شنای کرال یا قورباغه)",
+        optAdv: "پیشرفته (اصلاح تکنیک و افزایش سرعت)",
+        lblPhone: "شماره تماس *",
+        lblNotes: "روزهای پیشنهادی یا هدف شما از یادگیری شنا (اختیاری)",
+        btnSubmitForm: "ثبت درخواست تعیین سطح ✅",
+        btnCopySummary: "کپی مشخصات برای ارسال به مربی 📋",
+        footerText: "آکادمی آموزش شنا و مهارت‌های آبی — گروه آربابا | با مربی‌گری محمد مولودی"
+      },
+      ku: {
+        brand: "گرووپی ئاربابا | ڕاهێنەر محەمەد مەولوودی",
+        navGallery: "گەلەری فێرکاری",
+        navPodcast: "پۆدکاستەکان",
+        navVideo: "ڤیدیۆکان",
+        navGame: "یاری مەلەوان",
+        navRegister: "دیاریکردنی ئاست",
+        heroTag: "فێرکاریی زانستی، سەلامەت و پڕ لە وزە بۆ هەموو تەمەنەکان",
+        mainTitle: "ئەکادیمیای فێرکاریی مەلەوانی و لێهاتووییە ئاوییەکان بە ڕاهێنەرایەتی محەمەد مەولوودی لە گرووپی ئاربابا",
+        heroSubtitle: "لە یەکەم هەنگاوی ئاشنابوون بە ئاو تا چاککردنی تەکنیکە پیشەییەکانی مەلەوانی؛ تایبەت بە لاوان، مێرمنداڵان، منداڵان و گەورەساڵان.",
+        ageYouth: "🔥 تایبەت بە لاوان و مێرمنداڵان",
+        ageKids: "🎈 منداڵان (ئاشنابوون بە ئاو)",
+        ageAdults: "🏅 گەورەساڵان (تەندروستی و ئاودەرمانی)",
+        galleryTitle: "جیهانی پڕ لە وزەی مەلەوانی و لێهاتووییە ئاوییەکان",
+        galleryDesc: "بۆ بینینی وێنەکان بە قەبارەی گەورەتر، کلیک لەسەر هەر کارتێک بکە.",
+        zoomText: "گەورەکردن 🔍",
+        card1Title: "ڕاهێنەرایەتی بنەڕەتی و هەنگاو بە هەنگاو",
+        card1Desc: "فێربوونی دروستی هەناسەدان، سەرئاوکەوتن و شێوازە ستانداردەکان لەژێر چاودێری ڕاهێنەر.",
+        card2Title: "هێز، خێرایی و خۆڕاگری لاوان",
+        card2Desc: "بەرنامەی ڕاهێنانی پڕجۆش بۆ زیادکردنی ئامادەیی جەستەیی و زاڵبوون بەسەر قووڵاییدا.",
+        card3Title: "متمانەبەخۆبوون و سەلامەتی لە مەلەوانگە",
+        card3Desc: "زاڵبوون بەسەر ترس لە ئاو و فێربوونی لێهاتووییەکانی خۆپاراستن لە ژینگەیەکی ئارامدا.",
+        card4Title: "خۆشی بەکۆمەڵ لە گرووپی ئاربابا",
+        card4Desc: "فێرکاریی بەکۆمەڵ بۆ منداڵان، مێرمنداڵان، لاوان و گەورەساڵان پێکەوە.",
+        podcastSectionTitle: "🎧 ڕادیۆی مەلەوانگە (پۆدکاستە فێرکارییەکان)",
+        podcastSectionDesc: "بۆ گوێگرتن لە پۆدکاست بە زمانی فارسی یان کوردی سۆرانی، دوگمەی لێدان دابگرە.",
+        podFaBadge: "وەشانی فارسی",
+        podFaTitle: "پۆدکاستی هاندەر: بانگهێشت بۆ جیهانی پڕوزەی ئاو",
+        podFaDesc: "گفتوگۆیەکی دۆستانە سەبارەت بە سوودەکانی مەلەوانی بۆ تەندروستی لاوان و مێرمنداڵان.",
+        podKuBadge: "کوردی سۆرانی",
+        podKuTitle: "پۆدکاستی تایبەت: چێژ و تەندروستی لە مەلەوانگە",
+        podKuDesc: "ڕێنمایی گشتی و هاندانی لاوان و بنەماڵەکان بۆ فێربوونی زانستیی مەلەوانی لە گرووپی ئاربابا.",
+        videoSectionTitle: "🎬 ئەکادیمیای ڤیدیۆیی لێهاتووییەکانی مەلەوانی",
+        videoSectionDesc: "ڤیدیۆی کورتی فێرکاری و ڕاهێنان لەگەڵ ڕاهێنەر محەمەد مەولوودی",
+        vid1Time: "ماوە: ١٣ چرکە",
+        vid1Title: "بەشی یەکەم: دەستپێکی پڕوزە و ئاشنابوون بە ئاو",
+        vid1Desc: "دیمەنێکی کورت لە کەشی فێرکاری و خۆشیی یەکەم هەنگاوەکانی فێربوونی مەلەوانی.",
+        vid2Time: "ماوە: ٢٥ چرکە",
+        vid2Title: "بەشی دووەم: جێبەجێکردنی تەکنیک و هاوسەنگی لە مەلەوانگە",
+        vid2Desc: "گرنگیدان بە جووڵەی دەست و قاچ، هاوسەنگی لەسەر ئاو و زیادکردنی خێرایی مەلەوان.",
+        vid3Time: "ماوە: ١٤ چرکە",
+        vid3Title: "بەشی سێیەم: زاڵبوون، سەلامەتی و متمانەبەخۆبوون لە ئاودا",
+        vid3Desc: "پێداچوونەوەی خاڵە گرنگەکانی کۆنترۆڵکردنی هەناسە و ئارامی لە قووڵاییدا.",
+        gameSectionTitle: "🎮 یاری کارلێککاری «چالێنجی مەلەوانی زیرەک»",
+        gameSectionDesc: "ئەڵقە زێڕینەکان (🏅) و بڵقی ئۆکسجین (🫧) کۆبکەرەوە و لە بەربەستەکان (⚡) دووربکەوەرەوە!",
+        hudScore: "خاڵ:",
+        hudBest: "ڕیکۆرد:",
+        hudOxygen: "ئۆکسجین:",
+        gameStartTitle: "ئامادەیت بۆ خۆهەڵدانە ناو مەلەوانگەی ئاربابا؟",
+        gameStartDesc: "بە دەستلێدان لە شاشە یان دوگمەکانی چەپ و ڕاست مەلەوانەکە ئاڕاستە بکە؛ بڵقی ئۆکسجین بگرە تا هەناسەت تەواو نەبێت!",
+        gameStartBtn: "دەستپێکردنی یاری 🏊‍♂️",
+        gameRestartBtn: "دووبارە دەستپێکردنەوە 🔄",
+        gameOverTitle: "کۆتایی خولی مەلەوانی!",
+        btnRight: "ڕاست ▶",
+        btnLeft: "◀ چەپ",
+        formSectionTitle: "📝 فۆرمی دیاریکردنی ئاست و ناونووسین",
+        formSectionDesc: "زانیارییەکانت بنووسە تا بەرنامەی ڕاهێنانی گونجاو لەگەڵ ئاست و تەمەنت دیاری بکرێت.",
+        lblName: "ناو و نازناوی فێرخواز *",
+        lblAge: "ئاستی تەمەن *",
+        optYouth: "لاوان (١٨ تا ٣٠ ساڵ)",
+        optTeen: "مێرمنداڵان (١٢ تا ١٧ ساڵ)",
+        optKids: "منداڵان (٥ تا ١١ ساڵ)",
+        optAdult: "گەورەساڵان (سەرووی ٣٠ ساڵ)",
+        lblLevel: "ئاستی ئێستای مەلەوانی *",
+        optBeginner: "سەرەتایی (ئاشنابوون بە ئاو و نەهێشتنی ترس)",
+        optInter: "ناوەند (ئاشنا بە شێوازی کرۆڵ یان بۆق)",
+        optAdv: "پێشکەوتوو (چاککردنی تەکنیک و زیادکردنی خێرایی)",
+        lblPhone: "ژمارەی مۆبایل *",
+        lblNotes: "ڕۆژە پێشنیارکراوەکان یان ئامانجت لە فێربوونی مەلەوانی (ئارەزوومەندانە)",
+        btnSubmitForm: "تۆمارکردنی داواکاری ✅",
+        btnCopySummary: "کۆپیکردنی زانیارییەکان بۆ ناردن بۆ ڕاهێنەر 📋",
+        footerText: "ئەکادیمیای فێرکاریی مەلەوانی و لێهاتووییە ئاوییەکان — گرووپی ئاربابا | بە ڕاهێنەرایەتی محەمەد مەولوودی"
+      }
+    };
+
+    let currentLang = 'fa';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'fa' ? 'ku' : 'fa';
+      const dict = translations[currentLang];
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      const btn = document.getElementById('langToggle');
+      btn.textContent = currentLang === 'fa' ? 'کوردی سۆرانی' : 'فارسی';
+    }
+
+    /* =========================
+       ۲. مدیریت هوشمند صدا و بازیابی ویدیوی سوم
+       ========================= */
+    const allMedia = document.querySelectorAll('audio, video');
+    allMedia.forEach(media => {
+      media.addEventListener('play', () => {
+        allMedia.forEach(other => {
+          if (other !== media && !other.paused) {
+            other.pause();
+          }
+        });
+      });
+    });
+
+    let video3TriedFallback = false;
+    function handleVideo3Error(videoEl) {
+      if (!video3TriedFallback) {
+        video3TriedFallback = true;
+        videoEl.src = 'swimm2.mp4';
+        videoEl.load();
+        return;
+      }
+      const alertBox = document.getElementById('video3Alert');
+      alertBox.style.display = 'block';
+      alertBox.innerHTML = '⚠️ <strong>ویدیوی سوم در پوشه پیدا نشد یا کدک آن پشتیبانی نمی‌شود:</strong><br>۱. مطمئن شوید نام فایل دقیقاً <code>mswimm2.mp4</code> (با حروف کوچک و بدون پسوند تکراری مثل <code>.mp4.mp4</code>) کنار <code>index.html</code> باشد.<br>۲. اگر فایل موجود است اما تصویر سیاه است، ویدیو را به فرمت استاندارد <strong>MP4 (H.264)</strong> تبدیل کنید.';
+    }
+
+    /* =========================
+       ۳. مودال بزرگ‌نمایی تصاویر پیکساری
+       ========================= */
+    function openLightbox(src, caption) {
+      const box = document.getElementById('lightbox');
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      box.classList.add('active');
+    }
+
+    function closeLightbox(e, force = false) {
+      if (force || e.target.id === 'lightbox') {
+        document.getElementById('lightbox').classList.remove('active');
+      }
+    }
+
+    /* =========================
+       ۴. بازی تعاملی «چالش شناگر هوشمند»
+       ========================= */
+    const canvas = document.getElementById('swimCanvas');
+    const ctx = canvas.getContext('2d');
+    const scoreEl = document.getElementById('scoreVal');
+    const bestEl = document.getElementById('bestVal');
+    const oxygenFill = document.getElementById('oxygenFill');
+    const livesEl = document.getElementById('livesVal');
+    const overlay = document.getElementById('gameOverlay');
+    const overlayTitle = document.getElementById('overlayTitle');
+    const overlayDesc = document.getElementById('overlayDesc');
+    const gameTipBox = document.getElementById('gameTipBox');
+    const startBtn = document.getElementById('startGameBtn');
+
+    const swimTips = {
+      fa: [
+        "💡 نکته مربی: همیشه قبل از ورود به آب، ۵ دقیقه بدن خود را با حرکات کششی گرم کنید.",
+        "💡 نکته مربی: بازدم آرام در زیر آب و دم سریع در بالای آب، راز خسته‌نشدن در شناست.",
+        "💡 نکته مربی: قبل از ورود به استخر حتماً دوش بگیرید تا دمای بدن با آب هماهنگ شود.",
+        "💡 نکته مربی: در قسمت‌های عمیق استخر همیشه با آرامش و با رعایت فاصله ایمنی شنا کنید."
+      ],
+      ku: [
+        "💡 ڕێنمایی ڕاهێنەر: هەمیشە پێش چوونە ناو ئاو، ٥ خولەک جەستەت گەرم بکە.",
+        "💡 ڕێنمایی ڕاهێنەر: هەناسەدانەوەی هێواش لەژێر ئاودا نهێنی ماندوونەبوونە لە مەلەوانیدا.",
+        "💡 ڕێنمایی ڕاهێنەر: پێش چوونە ناو مەلەوانگە خۆت بشۆ تا پلەی گەرمی جەستەت لەگەڵ ئاوەکە بگونجێت.",
+        "💡 ڕێنمایی ڕاهێنەر: لە بەشە قووڵەکانی مەلەوانگە هەمیشە بە ئارامی و بە سەلامەتی مەلە بکە."
+      ]
+    };
+
+    let bestScore = Number(localStorage.getItem('arbaba_swimm_best') || 0);
+    bestEl.textContent = bestScore;
+
+    let gameRunning = false;
+    let score = 0;
+    let oxygen = 100;
+    let lives = 3;
+    let items = [];
+    let spawnTimer = 0;
+    let waveOffset = 0;
+
+    const swimmer = {
+      x: canvas.width / 2,
+      y: canvas.height - 62,
+      radius: 22,
+      targetX: canvas.width / 2
+    };
+
+    function moveSwimmer(dir) {
+      if (!gameRunning) return;
+      swimmer.targetX += dir * 75;
+      swimmer.targetX = Math.max(40, Math.min(canvas.width - 40, swimmer.targetX));
+    }
+
+    document.addEventListener('keydown', e => {
+      if (!gameRunning) return;
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') moveSwimmer(-1);
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') moveSwimmer(1);
+    });
+
+    canvas.addEventListener('pointermove', e => {
+      if (!gameRunning) return;
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const posX = (e.clientX - rect.left) * scaleX;
+      swimmer.targetX = Math.max(35, Math.min(canvas.width - 35, posX));
+    });
+
+    canvas.addEventListener('pointerdown', e => {
+      if (!gameRunning) return;
+      const rect = canvas.getBoundingClientRect();
+      const scaleX = canvas.width / rect.width;
+      const posX = (e.clientX - rect.left) * scaleX;
+      swimmer.targetX = Math.max(35, Math.min(canvas.width - 35, posX));
+    });
+
+    function startGame() {
+      score = 0;
+      oxygen = 100;
+      lives = 3;
+      items = [];
+      spawnTimer = 0;
+      swimmer.x = canvas.width / 2;
+      swimmer.targetX = canvas.width / 2;
+      updateHud();
+      overlay.classList.add('hidden');
+      gameRunning = true;
+      requestAnimationFrame(gameLoop);
+    }
+
+    function updateHud() {
+      scoreEl.textContent = score;
+      oxygenFill.style.width = Math.max(0, oxygen) + '%';
+      oxygenFill.style.background = oxygen < 30 ? '#ef4444' : 'linear-gradient(90deg, #38bdf8, #4ade80)';
+      livesEl.textContent = '❤️'.repeat(Math.max(0, lives));
+    }
+
+    function spawnItem() {
+      const rand = Math.random();
+      let type = 'ring';
+      if (rand < 0.34) type = 'oxygen';
+      else if (rand > 0.68) type = 'hazard';
+
+      items.push({
+        x: 45 + Math.random() * (canvas.width - 90),
+        y: -25,
+        r: 18,
+        speed: 2.5 + Math.min(3.5, score / 120) + Math.random() * 1.2,
+        type
+      });
+    }
+
+    function endGame() {
+      gameRunning = false;
+      if (score > bestScore) {
+        bestScore = score;
+        localStorage.setItem('arbaba_swimm_best', bestScore);
+        bestEl.textContent = bestScore;
+      }
+
+      const tipsArr = swimTips[currentLang];
+      const randomTip = tipsArr[Math.floor(Math.random() * tipsArr.length)];
+
+      overlayTitle.textContent = translations[currentLang].gameOverTitle;
+      overlayDesc.textContent = currentLang === 'fa'
+        ? `امتیاز نهایی شما در این دور: ${score} | رکورد ثبت‌شده: ${bestScore}`
+        : `کۆی خاڵەکانت لەم خولەدا: ${score} | باشترین ڕیکۆرد: ${bestScore}`;
+
+      gameTipBox.textContent = randomTip;
+      gameTipBox.style.display = 'block';
+      startBtn.textContent = translations[currentLang].gameRestartBtn;
+      overlay.classList.remove('hidden');
+    }
+
+    function drawPool() {
+      ctx.fillStyle = '#0096c7';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      waveOffset += 1.6;
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.24)';
+      ctx.lineWidth = 3;
+      ctx.setLineDash([18, 14]);
+      ctx.lineDashOffset = -waveOffset;
+
+      [170, 340, 510].forEach(laneX => {
+        ctx.beginPath();
+        ctx.moveTo(laneX, 0);
+        ctx.lineTo(laneX, canvas.height);
+        ctx.stroke();
+      });
+      ctx.setLineDash([]);
+    }
+
+    function drawSwimmer() {
+      swimmer.x += (swimmer.targetX - swimmer.x) * 0.18;
+
+      ctx.beginPath();
+      ctx.arc(swimmer.x, swimmer.y, swimmer.radius + 7, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(202, 240, 248, 0.35)';
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.arc(swimmer.x, swimmer.y, swimmer.radius, 0, Math.PI * 2);
+      ctx.fillStyle = '#ff7b00';
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#ffffff';
+      ctx.stroke();
+
+      ctx.fillStyle = '#023e8a';
+      ctx.fillRect(swimmer.x - 13, swimmer.y - 7, 10, 6);
+      ctx.fillRect(swimmer.x + 3, swimmer.y - 7, 10, 6);
+    }
+
+    function gameLoop() {
+      if (!gameRunning) return;
+
+      drawPool();
+      drawSwimmer();
+
+      oxygen -= 0.085;
+      if (oxygen <= 0) {
+        oxygen = 0;
+        updateHud();
+        endGame();
+        return;
+      }
+
+      spawnTimer++;
+      if (spawnTimer > 38) {
+        spawnItem();
+        spawnTimer = 0;
+      }
+
+      ctx.font = '24px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+
+      for (let i = items.length - 1; i >= 0; i--) {
+        const it = items[i];
+        it.y += it.speed;
+
+        const icon = it.type === 'ring' ? '🏅' : it.type === 'oxygen' ? '🫧' : '⚡';
+        ctx.fillText(icon, it.x, it.y);
+
+        const dist = Math.hypot(swimmer.x - it.x, swimmer.y - it.y);
+        if (dist < swimmer.radius + it.r) {
+          if (it.type === 'ring') {
+            score += 10;
+          } else if (it.type === 'oxygen') {
+            oxygen = Math.min(100, oxygen + 24);
+            score += 5;
+          } else {
+            lives -= 1;
+            if (lives <= 0) {
+              updateHud();
+              endGame();
+              return;
+            }
+          }
+          items.splice(i, 1);
+          continue;
+        }
+
+        if (it.y > canvas.height + 30) {
+          items.splice(i, 1);
+        }
+      }
+
+      updateHud();
+      requestAnimationFrame(gameLoop);
+    }
+
+    /* =========================
+       ۵. مدیریت فرم تعیین سطح و ثبت‌نام
+       ========================= */
+    let lastSummaryText = '';
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('fullName').value.trim();
+      const age = document.getElementById('ageGroup').value;
+      const level = document.getElementById('skillLevel').value;
+      const phone = document.getElementById('phone').value.trim();
+      const notes = document.getElementById('notes').value.trim() || (currentLang === 'fa' ? 'ندارد' : 'نییە');
+
+      lastSummaryText = currentLang === 'fa'
+        ? `✅ درخواست تعیین سطح در آکادمی شنا گروه آربابا ثبت شد:\n• نام هنرجو: ${name}\n• رده سنی: ${age}\n• سطح فعلی: ${level}\n• شماره تماس: ${phone}\n• توضیحات: ${notes}`
+        : `✅ داواکاری دیاریکردنی ئاست لە ئەکادیمیای مەلەوانی گرووپی ئاربابا تۆمارکرا:\n• ناوی فێرخواز: ${name}\n• ئاستی تەمەن: ${age}\n• ئاستی مەلەوانی: ${level}\n• ژمارەی مۆبایل: ${phone}\n• تێبینی: ${notes}`;
+
+      const resBox = document.getElementById('formResult');
+      document.getElementById('formSummaryText').textContent = lastSummaryText;
+      resBox.classList.add('active');
+    }
+
+    function copyFormSummary() {
+      if (!lastSummaryText) return;
+      navigator.clipboard.writeText(lastSummaryText).then(() => {
+        alert(currentLang === 'fa' ? 'مشخصات شما کپی شد! اکنون می‌توانید آن را برای مربی ارسال کنید.' : 'زانیارییەکان کۆپی کران! ئێستا دەتوانیت بۆ ڕاهێنەری بنێریت.');
+      });
+    }
+  </script>
+</body>
+</html>
